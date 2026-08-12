@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.5 on win32)" generated="2026-08-12T11:02:20.263336" rpa="false" schemaversion="5">
+<suite id="s1" name="Amazon" source="C:\Users\fierroe\Documents\Ernesto Fierro Rivas\ROBOT\amazon-evolution\tests\Amazon.robot">
+<test id="s1-t1" name="User can search for products" line="16">
+<kw name="Begin Web Test" owner="Common" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:21.043931" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-08-12T11:02:21.043522" elapsed="2.028519"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:21.041904" elapsed="2.030649"/>
+</kw>
+<kw name="Search for Products" owner="Amazon">
+<kw name="Load" owner="LandingPage">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:23.079966" level="INFO">Opening url 'http://www.amazon.com'</msg>
+<arg>http://www.amazon.com</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-08-12T11:02:23.079311" elapsed="0.912751"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:23.078491" elapsed="0.913918"/>
+</kw>
+<kw name="Verify Page Loaded" owner="LandingPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>All</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-08-12T11:02:23.993277" elapsed="4.015921"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:23.992779" elapsed="4.016757"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:28.011292" level="INFO">Typing text 'Ferrari 458' into text field 'id=twotabsearchtextbox'.</msg>
+<arg>id=twotabsearchtextbox</arg>
+<arg>Ferrari 458</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:02:28.009985" elapsed="0.560777"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:28.572061" level="INFO">Clicking button 'xpath=//*[@id="nav-flyout-iss-anchor"]/div[2]/div/div[3]/span[1]/span/input'.</msg>
+<arg>xpath=//*[@id="nav-flyout-iss-anchor"]/div[2]/div/div[3]/span[1]/span/input</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:02:28.571319" elapsed="0.397200"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:28.969969" level="INFO">Clicking button 'xpath=//*[@id="nav-search-submit-button"]'.</msg>
+<arg>xpath=//*[@id="nav-search-submit-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:02:28.969030" elapsed="4.262495"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>resultados para "Ferrari 458"</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-08-12T11:02:33.232059" elapsed="0.084319"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:23.077258" elapsed="10.239655"/>
+</kw>
+<kw name="End Web Test" owner="Common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-08-12T11:02:33.322052" elapsed="2.737638"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:33.321086" elapsed="2.738843"/>
+</kw>
+<doc>This is some basic info about the test</doc>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-08-12T11:02:21.039823" elapsed="15.020514"/>
+</test>
+<test id="s1-t2" name="User must sign in to check out" line="21">
+<kw name="Begin Web Test" owner="Common" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:36.064408" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<arg>about:blank</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-08-12T11:02:36.063908" elapsed="1.767275"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:36.063157" elapsed="1.768367"/>
+</kw>
+<kw name="Search for Products" owner="Amazon">
+<kw name="Load" owner="LandingPage">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:37.853828" level="INFO">Opening url 'http://www.amazon.com'</msg>
+<arg>http://www.amazon.com</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-08-12T11:02:37.853532" elapsed="0.910980"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:37.853004" elapsed="0.912034"/>
+</kw>
+<kw name="Verify Page Loaded" owner="LandingPage">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>All</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-08-12T11:02:38.766827" elapsed="4.017505"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:38.765799" elapsed="4.018867"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:42.785741" level="INFO">Typing text 'Ferrari 458' into text field 'id=twotabsearchtextbox'.</msg>
+<arg>id=twotabsearchtextbox</arg>
+<arg>Ferrari 458</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:02:42.785022" elapsed="0.484697"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:43.271409" level="INFO">Clicking button 'xpath=//*[@id="nav-flyout-iss-anchor"]/div[2]/div/div[3]/span[1]/span/input'.</msg>
+<arg>xpath=//*[@id="nav-flyout-iss-anchor"]/div[2]/div/div[3]/span[1]/span/input</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:02:43.270356" elapsed="0.399096"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:43.671044" level="INFO">Clicking button 'xpath=//*[@id="nav-search-submit-button"]'.</msg>
+<arg>xpath=//*[@id="nav-search-submit-button"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:02:43.670173" elapsed="4.314898"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>resultados para "Ferrari 458"</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-08-12T11:02:47.985647" elapsed="0.092902"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:37.852212" elapsed="10.226585"/>
+</kw>
+<kw name="Select Product from Search Results" owner="Amazon">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:48.084374" level="INFO">Clicking element 'xpath=//h2[@aria-label='Rastar Coche RC | Radio Auto a control remoto escala 1/14 Ferrari 458 Special A, modelo de coche de juguete para niños, auto de apertura y cierre automático, rojo']//ancestor::a'.</msg>
+<arg>xpath=//h2[@aria-label='Rastar Coche RC | Radio Auto a control remoto escala 1/14 Ferrari 458 Special A, modelo de coche de juguete para niños, auto de apertura y cierre automático, rojo']//ancestor::a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:02:48.080384" elapsed="9.341143"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Rastar Coche RC</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-08-12T11:02:57.422095" elapsed="0.739191"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:48.079471" elapsed="10.082156"/>
+</kw>
+<kw name="Add Product to Cart" owner="Amazon">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:02:58.175506" level="INFO">Clicking button 'id=add-to-cart-button'.</msg>
+<arg>id=add-to-cart-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:02:58.174840" elapsed="1.968183"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Agregado al carrito</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-08-12T11:03:00.143888" elapsed="1.796807"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:02:58.173938" elapsed="3.767076"/>
+</kw>
+<kw name="Begin Checkout" owner="Amazon">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-08-12T11:03:01.943191" level="INFO">Clicking button 'xpath=//*[@id="sc-buy-box-ptc-button"]/span/input'.</msg>
+<arg>xpath=//*[@id="sc-buy-box-ptc-button"]/span/input</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-12T11:03:01.942588" elapsed="1.762615"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Iniciar sesión o crear una cuenta</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-08-12T11:03:03.706288" elapsed="0.083664"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:03:01.941793" elapsed="1.848483"/>
+</kw>
+<kw name="End Web Test" owner="Common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-08-12T11:03:03.793357" elapsed="2.959162"/>
+</kw>
+<status status="PASS" start="2026-08-12T11:03:03.792234" elapsed="2.960584"/>
+</kw>
+<doc>This is some basic info about the test</doc>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-08-12T11:02:36.061759" elapsed="30.691521"/>
+</test>
+<doc>This is some basic info about the whole suite</doc>
+<status status="PASS" start="2026-08-12T11:02:20.267870" elapsed="46.487178"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="2" fail="0" skip="0">Smoke</stat>
+</tag>
+<suite>
+<stat name="Amazon" id="s1" pass="2" fail="0" skip="0">Amazon</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
